@@ -1,6 +1,7 @@
 packages:
-  - "apps/**"
-  - "configs/**"
-  - "packages/**"
-  - "!**/**/dist"
-  - "!**/**/lib"
+  - 'apps/**'
+  - 'configs/**'
+  - 'plugins/**'
+  - 'packages/**'
+  - '!**/**/dist'
+  - '!**/**/lib'
